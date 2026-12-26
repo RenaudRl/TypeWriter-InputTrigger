@@ -40,7 +40,7 @@ The extension declares no command and no permission.
 
 ## 📋 Requirements
 
-- **Typewriter** `0.9.0-beta-177`
+- **Typewriter** `0.9.0-beta-178`
 - **Paper** 1.21.x (no Folia support is promised)
 
 ## ⚙️ Configuration
